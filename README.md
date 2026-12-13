@@ -9,7 +9,7 @@ It ships as two builds of the same program. A robot installs one:
 | `rfabricd` (default) | Everything, including interactive media (live video) and teleoperation | GStreamer |
 | `rfabricd-core` | The same subcommands, config and provisioning, without interactive media and teleoperation (no GStreamer, no LiveKit) | none |
 
-- Linux and macOS on amd64 and arm64
+- Linux on amd64 and arm64, macOS on Apple silicon (arm64)
 - systemd-managed on Debian/Ubuntu and RHEL/Fedora via the official `.deb` / `.rpm` packages
 - X.509 device identity minted on first boot from a one-time bootstrap token
 
